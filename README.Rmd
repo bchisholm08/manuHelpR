@@ -15,33 +15,29 @@ knitr::opts_chunk$set(
 
 # manuHelpR
 
-<!-- badges: start -->
-<!-- badges: end -->
-
-## Purpose of manuHelpR...
-...is to assist researchers with streamlining information from their .R or .Rmd files and converting them into useful file types for writing manuscripts. 
-
-The initial inspiration for this was creating a single BibTex file from the packages called in a script and converting them into BibTeX file (.bib) for importing to Zotero.
+...(or "Manuscript HelpeR") is a tool for researchers to streamline creating citations for package dependencies from .R or .Rmd files and automatically converting them into useful file types for Zotero (and other programs of your choosing), such as BibTeX (.bib) and RIS (.RIS). 
 
 ## Installation
 
-You can install the development version of manuHelpR from [GitHub](https://github.com/) with:
+You can install the current version of manuHelpR from [GitHub](https://github.com/) by running:
 
 ``` r
 # install.packages("pak")
 pak::pak("bchisholm08/manuHelpR")
 ```
 
-## Example
+## Examples
 
-Below is a basic example showing how to create your own .bib citations from an inputted file. 
-
+How to create your own .bib citations from an .R file.
 ```
 library(manuHelpR)
 
-a = "path/to/myScript.Rmd" # or .R
+get_citations("analysis.R", output_file = "analysisReferences.bib", format = "bib")
+```
 
-b = "path/to/myCitations.bib"
+How to create .RIS citations from an .Rmd file 
+```
+library(manuHelpR)
 
-getScriptBibTeX_list(a,b)
+get_citations("subsetDataAnalysis.Rmd", output_file = "subsetDataAnalysis_References.ris", format = "ris")
 ```

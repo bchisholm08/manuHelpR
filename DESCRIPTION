@@ -1,9 +1,10 @@
 Package: manuHelpR
 Title: Helper functions for preparing manuscripts from the RStudio workflow 
-Version: 0.0.0.9000
+Version: 0.1.0
 Authors@R: 
     person("Brady", "Chisholm, M", , "bmc@brady-c.cc", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
+Description: Automates extraction of packages dependencies from R scripts and R Markdown documents. The list of packages are then 
+    exported into BibTeX or RIS formats to streamline manuscript writing. 
 License: GPL (>= 3)
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
